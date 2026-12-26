@@ -1,0 +1,8 @@
+Clean-copy test 2026-12-26: copied publish-815 to /tmp/clean815
+witness n=10 critical, cycle counts {3: 5, 4: 14, 5: 12, 6: 28, 7: 32, 8: 28, 9: 16, 10: 0}
+negative control (tampered edge) rejected
+negative control (tampered C8 count) rejected
+verify815 PASS
+graphs14=40116600 critical=1191060 critical_C8free=0
+8 [8] INFEASIBLE time 2.1
+clean-copy 815 PASS

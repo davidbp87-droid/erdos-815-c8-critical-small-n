@@ -1,0 +1,4 @@
+n,k,result
+8,8,no C8-free degree-3-critical graph (CP-SAT INFEASIBLE; C brute force agrees)
+9,8,no C8-free degree-3-critical graph (CP-SAT INFEASIBLE)
+10,8,undecided (CP-SAT UNKNOWN 300s)

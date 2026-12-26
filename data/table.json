@@ -1,0 +1,114 @@
+{
+ "claim": "no C8-free degree-3-critical graph on n=8 or n=9 vertices",
+ "infeasible": [
+  {
+   "n": 8,
+   "k": 8,
+   "solver": "CP-SAT",
+   "status": "INFEASIBLE"
+  },
+  {
+   "n": 9,
+   "k": 8,
+   "solver": "CP-SAT",
+   "status": "INFEASIBLE"
+  }
+ ],
+ "undecided": [
+  {
+   "n": 10,
+   "k": 8,
+   "solver": "CP-SAT",
+   "status": "UNKNOWN",
+   "seconds": 300
+  }
+ ],
+ "witness_n10": {
+  "n": 10,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    8,
+    7
+   ],
+   [
+    9,
+    7
+   ]
+  ],
+  "cycle_counts": {
+   "3": 5,
+   "4": 14,
+   "5": 12,
+   "6": 28,
+   "7": 32,
+   "8": 28,
+   "9": 16,
+   "10": 0
+  },
+  "note": "Narins-Pokrovskiy-Szabo G(T) construction; critical, has C8, no C10"
+ }
+}
