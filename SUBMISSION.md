@@ -15,3 +15,9 @@ mathematics. Not peer reviewed.
 Publication consent: yes.
 
 Signed: David Balsa <davidbp87@gmail.com>
+
+Reviewer note (2026-12-27): Erdős Problem a Day review zn4357
+VERIFIED the above and reported, by nauty geng enumeration, no
+C_8-free degree-3-critical graph on up to 12 vertices (any example
+needs >=13 vertices). Cited to the reviewer, not independently
+reproduced here; this package's own claim remains n<=9.

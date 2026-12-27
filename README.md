@@ -49,3 +49,12 @@ problem number (no record located), Erdős Problem a Day (no submission
 for #815 located), December 2026 claims (none located for #815; the 2026
 Di Braccio et al. paper above is declared). Negative searches are not a
 priority proof.
+
+## Reviewer note (2026-12-27)
+The Erdős Problem a Day review (submission zn4357) VERIFIED the n=8,9
+result above and reported an extension by nauty geng enumeration:
+every degree-3-critical graph on up to 12 vertices contains an
+8-cycle, so any C_8-free example needs at least 13 vertices. That
+extension is cited to the reviewer here; it has not been
+independently reproduced in this repository, whose own claim
+remains n<=9 (n=10 undecided in our run).
